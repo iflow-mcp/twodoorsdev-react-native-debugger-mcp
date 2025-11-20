@@ -1,0 +1,7 @@
+[2024-11-20 14:30:00] [STARTED] 开始处理项目: react-native-debugger-mcp
+[2024-11-20 14:30:00] [SUCCESS] ✅ 获取项目信息: github地址和项目名称
+[2024-11-20 14:30:00] [SUCCESS] ✅ 阅读代码: 项目类型Node.js，支持stdio协议，有2个工具：getConnectedApps和readConsoleLogsFromApp
+[2024-11-20 14:30:00] [SUCCESS] ✅ 修改配置文件: 已将name改为@iflow-mcp/react-native-debugger-mcp
+[2024-11-20 14:30:00] [SUCCESS] ✅ 修复问题: shebang已存在，支持stdio协议
+[2024-11-20 14:30:00] [SUCCESS] ✅ 构建项目: npm install && npm run build 成功
+[2024-11-20 14:30:00] [SUCCESS] ✅ 本地测试: MCP服务器可以正常调用list_tools，发现2个工具

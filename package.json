@@ -1,5 +1,5 @@
 {
-  "name": "@twodoorsdev/react-native-debugger-mcp",
+  "name": "@iflow-mcp/react-native-debugger-mcp",
   "description": "An MCP server that connects to your React Native application debugger",
   "version": "1.0.0",
   "author": {
